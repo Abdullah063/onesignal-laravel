@@ -1,0 +1,52 @@
+{
+    "name": "abdullah-altun/onesignal-laravel",
+    "description": "Send push notifications using Onesignal on Laravel applications.",
+    "type": "library",
+    "keywords": [
+        "laravel",
+        "onesignal",
+        "push",
+        "notification"
+    ],
+    "require": {
+        "php": "^8.0",
+        "guzzlehttp/guzzle": "^6.2|^7.2",
+        "illuminate/support": "^9.0|^10.0|^11.0|^12.0|^13.0",
+        "symfony/psr-http-message-bridge": "^2.0|^6.0|^7.0",
+        "ext-curl": "*",
+        "ext-json": "*"
+    },
+    "require-dev": {
+        "phpstan/phpstan": "^1.9"
+    },
+    "autoload": {
+        "psr-4": {
+            "AbdullahAltun\\OneSignal\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "AbdullahAltun\\OneSignal\\OneSignalServiceProvider"
+            ],
+            "aliases": {
+                "OneSignal": "AbdullahAltun\\OneSignal\\OneSignalFacade"
+            }
+        }
+    },
+    "authors": [
+        {
+            "name": "Abdullah Altun",
+            "email": "97386627+Abdullah063@users.noreply.github.com",
+            "homepage": "https://github.com/Abdullah063"
+        }
+    ],
+    "minimum-stability": "dev",
+    "prefer-stable": true,
+    "config": {
+      "sort-packages": true,
+      "preferred-install": "dist",
+      "optimize-autoloader": true
+    },
+    "license": "MIT"
+}
